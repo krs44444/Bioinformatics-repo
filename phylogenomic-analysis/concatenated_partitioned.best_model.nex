@@ -1,0 +1,24 @@
+#nexus
+begin sets;
+  charset locus_01.fasta.mafft.fasta = aligned-output/locus_01.fasta.mafft.fasta: ;
+  charset locus_02.fasta.mafft.fasta = aligned-output/locus_02.fasta.mafft.fasta: ;
+  charset locus_03.fasta.mafft.fasta = aligned-output/locus_03.fasta.mafft.fasta: ;
+  charset locus_04.fasta.mafft.fasta = aligned-output/locus_04.fasta.mafft.fasta: ;
+  charset locus_05.fasta.mafft.fasta = aligned-output/locus_05.fasta.mafft.fasta: ;
+  charset locus_06.fasta.mafft.fasta = aligned-output/locus_06.fasta.mafft.fasta: ;
+  charset locus_07.fasta.mafft.fasta = aligned-output/locus_07.fasta.mafft.fasta: ;
+  charset locus_08.fasta.mafft.fasta = aligned-output/locus_08.fasta.mafft.fasta: ;
+  charset locus_09.fasta.mafft.fasta = aligned-output/locus_09.fasta.mafft.fasta: ;
+  charset locus_10.fasta.mafft.fasta = aligned-output/locus_10.fasta.mafft.fasta: ;
+  charpartition mymodels =
+    HKY{5.84027}+F{0.356155,0.180679,0.226913,0.236254}+G4{0.263543}: locus_01.fasta.mafft.fasta{0.665979},
+    K2P{5.26208}+FQ+G4{0.283828}: locus_02.fasta.mafft.fasta{0.844261},
+    TIM{2.98312,0.489523,6.22436}+F{0.294803,0.20518,0.249822,0.250195}+R2{0.82842,0.238028,0.17158,4.67895}: locus_03.fasta.mafft.fasta{0.514684},
+    K3Pu{3.69671,0.719681}+F{0.244682,0.31031,0.282399,0.162609}+G4{1.33261}: locus_04.fasta.mafft.fasta{2.17188},
+    TPM3u{1.61335,5.56493}+F{0.334287,0.180475,0.210077,0.27516}+G4{0.720192}: locus_05.fasta.mafft.fasta{0.793143},
+    GTR{1.24118,4.1278,0.299881,0.96521,5.81823}+F{0.274783,0.27127,0.269917,0.18403}+R3{0.531788,0.078568,0.4353,1.14137,0.0329121,14.0186}: locus_06.fasta.mafft.fasta{3.21171},
+    TIM3{1.83806,6.67937,12.144}+F{0.266857,0.272935,0.253889,0.206318}+I{0.591351}+R2{0.318828,1.23034,0.0898209,6.76605}: locus_07.fasta.mafft.fasta{0.868053},
+    TPM2u{1.50956,5.02364}+F{0.206756,0.288927,0.287211,0.217106}+I{0.169366}+G4{1.65257}: locus_08.fasta.mafft.fasta{1.64537},
+    TIM{3.34964,0.843779,4.04191}+F{0.317393,0.22572,0.217694,0.239193}+I{0.189358}+G4{2.60251}: locus_09.fasta.mafft.fasta{1.48669},
+    GTR{1.89678,5.01883,0.149902,1.41729,9.88999}+F{0.282271,0.253449,0.266985,0.197295}+I{0.559615}+R2{0.319417,1.01085,0.120968,5.5975}: locus_10.fasta.mafft.fasta{1.02677};
+end;

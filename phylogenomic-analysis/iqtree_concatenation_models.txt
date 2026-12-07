@@ -1,0 +1,24 @@
+#nexus
+begin sets;
+  charset locus_01.fasta.mafft.fasta = aligned-output/locus_01.fasta.mafft.fasta: ;
+  charset locus_02.fasta.mafft.fasta = aligned-output/locus_02.fasta.mafft.fasta: ;
+  charset locus_03.fasta.mafft.fasta = aligned-output/locus_03.fasta.mafft.fasta: ;
+  charset locus_04.fasta.mafft.fasta = aligned-output/locus_04.fasta.mafft.fasta: ;
+  charset locus_05.fasta.mafft.fasta = aligned-output/locus_05.fasta.mafft.fasta: ;
+  charset locus_06.fasta.mafft.fasta = aligned-output/locus_06.fasta.mafft.fasta: ;
+  charset locus_07.fasta.mafft.fasta = aligned-output/locus_07.fasta.mafft.fasta: ;
+  charset locus_08.fasta.mafft.fasta = aligned-output/locus_08.fasta.mafft.fasta: ;
+  charset locus_09.fasta.mafft.fasta = aligned-output/locus_09.fasta.mafft.fasta: ;
+  charset locus_10.fasta.mafft.fasta = aligned-output/locus_10.fasta.mafft.fasta: ;
+  charpartition mymodels =
+    HKY+F+G4: locus_01.fasta.mafft.fasta,
+    K2P+G4: locus_02.fasta.mafft.fasta,
+    TIM+F+R2: locus_03.fasta.mafft.fasta,
+    K3Pu+F+G4: locus_04.fasta.mafft.fasta,
+    TPM3u+F+G4: locus_05.fasta.mafft.fasta,
+    GTR+F+R3: locus_06.fasta.mafft.fasta,
+    TIM3+F+I+R2: locus_07.fasta.mafft.fasta,
+    TPM2u+F+I+G4: locus_08.fasta.mafft.fasta,
+    TIM+F+I+G4: locus_09.fasta.mafft.fasta,
+    GTR+F+I+R2: locus_10.fasta.mafft.fasta;
+end;

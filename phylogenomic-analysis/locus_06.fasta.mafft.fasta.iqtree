@@ -1,0 +1,224 @@
+IQ-TREE 2.4.0 built Feb  7 2025
+
+Input file name: locus_06.fasta.mafft.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 24132
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 10 sequences with 6909 nucleotide sites
+Number of constant sites: 3274 (= 47.3875% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 3274 (= 47.3875% of all sites)
+Number of parsimony informative sites: 2046
+Number of distinct site patterns: 3138
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+GTR+F+I+G4       -37705.001   75464.002 +    0.828   75464.222 +    0.831   75648.698 +    0.984
+TIM+F+I+G4       -37718.006   75486.011 - 1.38e-05   75486.200 -  1.4e-05   75657.026 -   0.0153
+GTR+F+R2         -37712.505   75479.010 - 0.000456   75479.230 - 0.000458   75663.706 - 0.000542
+GTR+F+I+R2       -37708.846   75473.692 -  0.00652   75473.928 -  0.00648   75665.229 - 0.000253
+GTR+F+R3         -37705.021   75468.041 +     0.11   75468.294 +    0.108   75666.418 -  0.00014
+GTR+F+I+R3       -37704.717   75469.435 +   0.0548   75469.705 +   0.0536   75674.652 - 2.27e-06
+TIM3+F+I+G4      -37728.026   75506.052 - 6.12e-10   75506.241 - 6.24e-10   75677.067 -  6.8e-07
+GTR+F+G4         -37723.653   75499.305 - 1.79e-08   75499.509 - 1.81e-08   75677.161 - 6.49e-07
+TN+F+I+G4        -37740.172   75528.344 - 8.84e-15   75528.519 - 9.07e-15   75692.518 -    3e-10
+TVM+F+I+G4       -37733.972   75519.943 -  5.9e-13   75520.147 - 5.96e-13   75697.798 - 2.14e-11
+TIM2+F+I+G4      -37740.534   75531.069 - 2.26e-15   75531.258 - 2.31e-15   75702.083 - 2.51e-12
+K3Pu+F+I+G4      -37747.733   75543.466 -  4.6e-18   75543.640 - 4.72e-18   75707.640 - 1.56e-13
+TPM3u+F+I+G4     -37756.691   75561.383 - 5.92e-22   75561.557 - 6.07e-22   75725.557 - 2.01e-17
+HKY+F+I+G4       -37769.910   75585.820 - 2.92e-27   75585.980 - 3.02e-27   75743.153 - 3.03e-21
+TPM2u+F+I+G4     -37770.070   75588.140 - 9.16e-28   75588.314 -  9.4e-28   75752.314 - 3.11e-23
+GTR+F+I          -37781.577   75615.154 - 1.25e-33   75615.358 - 1.26e-33   75793.009 - 4.53e-32
+TVMe+I+G4        -37827.028   75700.055 - 4.57e-52   75700.216 - 4.72e-52   75857.389 - 4.74e-46
+SYM+I+G4         -37825.360   75698.719 - 8.91e-52   75698.893 - 9.15e-52   75862.893 - 3.03e-47
+TPM3+I+G4        -37849.834   75741.668 -  4.2e-61   75741.802 -  4.4e-61   75885.320 - 4.08e-52
+TIM3e+I+G4       -37847.923   75739.846 - 1.05e-60   75739.993 - 1.09e-60   75890.339 - 3.32e-53
+K3P+I+G4         -37898.803   75839.605 - 2.28e-82   75839.739 - 2.38e-82   75983.257 - 2.21e-73
+TIMe+I+G4        -37897.872   75839.745 - 2.12e-82   75839.892 - 2.21e-82   75990.237 - 6.74e-75
+K2P+I+G4         -37921.818   75883.635 - 6.25e-92   75883.757 - 6.59e-92   76020.447 - 1.86e-81
+TNe+I+G4         -37920.898   75883.796 - 5.77e-92   75883.930 - 6.04e-92   76027.448 -  5.6e-83
+TPM2+I+G4        -37921.807   75885.613 - 2.33e-92   75885.748 - 2.43e-92   76029.266 - 2.26e-83
+TIM2e+I+G4       -37921.004   75886.007 - 1.91e-92   75886.154 - 1.99e-92   76036.500 - 6.06e-85
+GTR+F            -38881.231   77812.462 -        0   77812.651 -        0   77983.477 -        0
+F81+F+I+G4       -39177.979   78399.958 -        0   78400.105 -        0   78550.451 -        0
+JC+I+G4          -39325.871   78689.741 -        0   78689.851 -        0   78819.712 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+I+G4
+
+Rate parameter R:
+
+  A-C: 1.1491
+  A-G: 3.3810
+  A-T: 0.4793
+  C-G: 0.8047
+  C-T: 4.7797
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2748
+  pi(C) = 0.2713
+  pi(G) = 0.2699
+  pi(T) = 0.184
+
+Rate matrix Q:
+
+  A   -0.9271    0.2202    0.6446    0.0623
+  C     0.223   -0.9978    0.1534    0.6213
+  G    0.6562    0.1542   -0.9404      0.13
+  T   0.09303    0.9158    0.1907      -1.2
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.2979
+Gamma shape alpha: 1.857
+
+ Category  Relative_rate  Proportion
+  0         0              0.2979
+  1         0.3925         0.1755
+  2         0.9099         0.1755
+  3         1.518          0.1755
+  4         2.876          0.1755
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -37693.2058 (s.e. 315.7244)
+Unconstrained log-likelihood (without tree): -47071.8702
+Number of free parameters (#branches + #model parameters): 27
+Akaike information criterion (AIC) score: 75440.4115
+Corrected Akaike information criterion (AICc) score: 75440.6313
+Bayesian information criterion (BIC) score: 75625.1072
+
+Total tree length (sum of branch lengths): 1.8678
+Sum of internal branch lengths: 0.3536 (18.9308% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ornithorhynchus_anatinus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-----------------Ornithorhynchus_anatinus
+|
+|                    +---------Dasypus_novemcinctus
++--------------------| (100)
+|                    |                +------------------Myotis_brandtii
+|                    |             +--| (84)
+|                    |             |  +------------------Tursiops_truncatus
+|                    |       +-----| (100)
+|                    |       |     +--------------Canis_familiaris
+|                    |  +----| (100)
+|                    |  |    |  +--------------------------Mus_musculus
+|                    |  |    +--| (79)
+|                    |  |       |  +--------------Pongo_abelii
+|                    |  |       +--| (51)
+|                    |  |          +------------------------Tupaia_belangeri
+|                    +--| (98)
+|                       +-----------------Loxodonta_africana
+|
++-----------Monodelphis_domestica
+
+Tree in newick format:
+
+(Ornithorhynchus_anatinus:0.1554711513,(Dasypus_novemcinctus:0.0851051537,((((Myotis_brandtii:0.1581487096,Tursiops_truncatus:0.1621575415)84:0.0173872557,Canis_familiaris:0.1274086051)100:0.0499483421,(Mus_musculus:0.2250351328,(Pongo_abelii:0.1307339392,Tupaia_belangeri:0.2125955027)51:0.0131719708)79:0.0190240696)100:0.0473746918,Loxodonta_africana:0.1539752129)98:0.0289467168)100:0.1777423780,Monodelphis_domestica:0.1036083421);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -37693.205753
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-----------------Ornithorhynchus_anatinus
+|
+|                    +---------Dasypus_novemcinctus
++--------------------| (100)
+|                    |                +------------------Myotis_brandtii
+|                    |             +--| (84)
+|                    |             |  +------------------Tursiops_truncatus
+|                    |       +-----| (100)
+|                    |       |     +--------------Canis_familiaris
+|                    |  +----| (100)
+|                    |  |    |  +--------------------------Mus_musculus
+|                    |  |    +--| (79)
+|                    |  |       |  +--------------Pongo_abelii
+|                    |  |       +--| (51)
+|                    |  |          +------------------------Tupaia_belangeri
+|                    +--| (98)
+|                       +-----------------Loxodonta_africana
+|
++-----------Monodelphis_domestica
+
+
+Consensus tree in newick format: 
+
+(Ornithorhynchus_anatinus:0.1554735622,(Dasypus_novemcinctus:0.0850838274,((((Myotis_brandtii:0.1581131498,Tursiops_truncatus:0.1621208653)84:0.0173958218,Canis_familiaris:0.1273823933)100:0.0499421607,(Mus_musculus:0.2249868236,(Pongo_abelii:0.1306814067,Tupaia_belangeri:0.2125434859)51:0.0131920682)79:0.0190310045)100:0.0473748717,Loxodonta_africana:0.1539548863)98:0.0289760519)100:0.1777205480,Monodelphis_domestica:0.1035977278);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t locus_06.fasta.mafft.fasta.treefile -m "GTR{1.14909,3.38102,0.479307,0.804734,4.77971}+F{0.274783,0.27127,0.269917,0.18403}+I{0.297871}+G4{1.85702}" --length 6909
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s locus_06.fasta.mafft.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s locus_06.fasta.mafft.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 19:05:53 2026
+Total CPU time used: 71.536166 seconds (0h:1m:11s)
+Total wall-clock time used: 15.15104706 seconds (0h:0m:15s)
+

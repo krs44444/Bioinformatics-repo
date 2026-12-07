@@ -1,0 +1,367 @@
+IQ-TREE multicore version 2.4.0 for Linux x86 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    erdos.dsm.fordham.edu (AVX512, FMA3, 156 GB RAM)
+Command: iqtree2 -p aligned-output/ -m MFP -B 1000 -bnni -T 5 --prefix concatenated_partitioned
+Seed:    101641 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec  6 19:24:49 2026
+Kernel:  AVX+FMA - 5 threads (80 CPU cores detected)
+
+Reading 10 alignment files in directory aligned-output/
+Reading alignment file aligned-output/locus_01.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000536899 secs using 24.96% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 999 columns, 275 distinct patterns
+105 parsimony-informative, 167 singleton sites, 727 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.32741e-05 secs using 96.17% CPU
+   1  Canis_familiaris            2.10%    passed     93.97%
+   2  Ornithorhynchus_anatinus   78.38%    passed     15.21%
+   3  Monodelphis_domestica      14.41%    passed     34.69%
+   4  Tursiops_truncatus          0.30%    passed     97.16%
+   5  Pongo_abelii                0.30%    passed     94.91%
+   6  Mus_musculus                1.80%    passed     92.92%
+   7  Dasypus_novemcinctus       10.81%    passed     88.31%
+   8  Myotis_brandtii            34.83%    passed     15.18%
+   9  Loxodonta_africana          0.30%    passed     92.28%
+  10  Tupaia_belangeri           10.21%    passed     96.77%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      15.35%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_02.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000656743 secs using 88.62% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 1998 columns, 477 distinct patterns
+331 parsimony-informative, 333 singleton sites, 1334 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.02029e-05 secs using 79.2% CPU
+   1  Myotis_brandtii             2.25%    passed     12.66%
+   2  Dasypus_novemcinctus        5.11%    passed     98.42%
+   3  Pongo_abelii                0.00%    passed     89.64%
+   4  Canis_familiaris            0.00%    passed     95.43%
+   5  Tursiops_truncatus          6.46%    passed     75.73%
+   6  Tupaia_belangeri           20.72%    passed     90.48%
+   7  Loxodonta_africana          0.00%    passed     99.83%
+   8  Mus_musculus                0.00%    failed      3.59%
+   9  Monodelphis_domestica       6.46%    failed      0.98%
+  10  Ornithorhynchus_anatinus    6.46%    passed     32.94%
+****  TOTAL                       4.74%  2 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_03.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000941197 secs using 521% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 2995 columns, 429 distinct patterns
+321 parsimony-informative, 407 singleton sites, 2267 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.7138e-05 secs using 81.69% CPU
+   1  Canis_familiaris            0.03%    passed     97.70%
+   2  Loxodonta_africana          0.03%    passed     72.82%
+   3  Myotis_brandtii             0.03%    passed     69.13%
+   4  Tursiops_truncatus          0.03%    passed     94.19%
+   5  Pongo_abelii                0.03%    passed     60.56%
+   6  Tupaia_belangeri            7.25%    passed     89.71%
+   7  Dasypus_novemcinctus        7.75%    passed     59.11%
+   8  Mus_musculus                0.03%    passed     26.61%
+   9  Monodelphis_domestica       0.53%    passed     56.21%
+  10  Ornithorhynchus_anatinus    0.73%    passed     10.48%
+****  TOTAL                       1.65%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_04.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.00111808 secs using 811.1% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 3969 columns, 2161 distinct patterns
+1100 parsimony-informative, 1496 singleton sites, 1373 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.7538e-05 secs using 83.52% CPU
+   1  Tupaia_belangeri           17.46%    passed     17.51%
+   2  Monodelphis_domestica      68.63%    failed      0.00%
+   3  Myotis_brandtii             3.70%    failed      0.00%
+   4  Ornithorhynchus_anatinus   43.08%    failed      1.78%
+   5  Mus_musculus                5.97%    passed     18.68%
+   6  Pongo_abelii                2.49%    passed     29.71%
+   7  Loxodonta_africana          3.63%    failed      0.88%
+   8  Dasypus_novemcinctus       10.36%    failed      0.01%
+   9  Canis_familiaris            6.73%    failed      4.83%
+  10  Tursiops_truncatus         18.29%    passed     70.50%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      18.03%  6 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_05.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000591393 secs using 466.5% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 4977 columns, 1143 distinct patterns
+471 parsimony-informative, 1256 singleton sites, 3250 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.6564e-05 secs using 96.59% CPU
+   1  Tupaia_belangeri           42.98%    passed      9.91%
+   2  Ornithorhynchus_anatinus   76.31%    passed     34.43%
+   3  Loxodonta_africana          3.62%    failed      3.99%
+   4  Canis_familiaris            0.72%    passed     98.39%
+   5  Monodelphis_domestica      25.56%    passed     35.17%
+   6  Tursiops_truncatus         27.00%    passed     38.54%
+   7  Mus_musculus               11.03%    passed     35.91%
+   8  Myotis_brandtii            12.30%    passed     45.34%
+   9  Pongo_abelii               20.13%    passed     20.49%
+  10  Dasypus_novemcinctus        1.15%    passed     90.65%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      22.08%  1 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_06.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000812583 secs using 589.4% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 6909 columns, 3138 distinct patterns
+2046 parsimony-informative, 1589 singleton sites, 3274 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.88671e-05 secs using 97.77% CPU
+   1  Ornithorhynchus_anatinus   23.75%    failed      0.00%
+   2  Dasypus_novemcinctus       48.63%    failed      0.00%
+   3  Myotis_brandtii             5.47%    failed      0.00%
+   4  Tursiops_truncatus         24.84%    failed      0.00%
+   5  Canis_familiaris           36.52%    passed      7.75%
+   6  Mus_musculus                6.17%    passed     22.80%
+   7  Pongo_abelii                4.43%    failed      0.00%
+   8  Loxodonta_africana         15.20%    failed      1.60%
+   9  Monodelphis_domestica       9.29%    failed      0.00%
+  10  Tupaia_belangeri           34.49%    failed      0.00%
+****  TOTAL                      20.88%  8 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_07.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000708387 secs using 661.5% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 6003 columns, 1104 distinct patterns
+905 parsimony-informative, 797 singleton sites, 4301 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.33179e-05 secs using 97.61% CPU
+   1  Dasypus_novemcinctus        7.80%    failed      1.99%
+   2  Loxodonta_africana          7.80%    passed     85.18%
+   3  Canis_familiaris           11.24%    passed     98.55%
+   4  Mus_musculus                0.10%    passed     29.08%
+   5  Myotis_brandtii             0.15%    failed      0.00%
+   6  Pongo_abelii                0.20%    passed     89.20%
+   7  Tursiops_truncatus          6.30%    failed      2.28%
+   8  Tupaia_belangeri            9.35%    passed     83.63%
+   9  Ornithorhynchus_anatinus   11.19%    passed     46.53%
+  10  Monodelphis_domestica       0.40%    failed      0.00%
+****  TOTAL                       5.45%  4 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_08.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000944313 secs using 521.6% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 7893 columns, 2936 distinct patterns
+1940 parsimony-informative, 2518 singleton sites, 3435 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.12249e-05 secs
+   1  Monodelphis_domestica      16.08%    failed      0.00%
+   2  Tupaia_belangeri           52.70%    failed      0.49%
+   3  Pongo_abelii                1.79%    passed      5.72%
+   4  Loxodonta_africana          4.79%    passed     33.33%
+   5  Dasypus_novemcinctus        3.74%    failed      1.42%
+   6  Canis_familiaris            5.55%    failed      0.00%
+   7  Mus_musculus                2.51%    failed      0.00%
+   8  Myotis_brandtii             1.41%    passed     56.31%
+   9  Tursiops_truncatus          3.88%    passed     97.70%
+  10  Ornithorhynchus_anatinus   35.96%    failed      0.00%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      12.84%  6 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_09.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.00118802 secs using 650.1% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 10250 columns, 3341 distinct patterns
+2075 parsimony-informative, 3565 singleton sites, 4610 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.18499e-05 secs
+   1  Mus_musculus                7.89%    passed     75.38%
+   2  Pongo_abelii                1.34%    passed     19.21%
+   3  Loxodonta_africana          1.66%    passed     11.25%
+   4  Tupaia_belangeri            7.36%    passed     24.27%
+   5  Dasypus_novemcinctus        2.24%    passed     36.32%
+   6  Monodelphis_domestica      32.60%    failed      0.00%
+   7  Ornithorhynchus_anatinus   47.58%    passed     13.17%
+   8  Tursiops_truncatus          4.40%    passed     87.12%
+   9  Canis_familiaris            0.93%    failed      0.00%
+  10  Myotis_brandtii            80.83%    failed      0.00%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      18.68%  3 sequences failed composition chi2 test (p-value<5%; df=3)
+Reading alignment file aligned-output/locus_10.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.0010182 secs using 436.6% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 9000 columns, 1763 distinct patterns
+1514 parsimony-informative, 1276 singleton sites, 6209 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.79391e-05 secs
+   1  Tursiops_truncatus          6.24%    failed      0.00%
+   2  Mus_musculus                0.47%    passed     39.99%
+   3  Canis_familiaris            0.20%    passed     46.40%
+   4  Myotis_brandtii             0.47%    failed      0.92%
+   5  Dasypus_novemcinctus        0.50%    failed      0.00%
+   6  Monodelphis_domestica       0.20%    failed      0.00%
+   7  Tupaia_belangeri           21.03%    passed     63.70%
+   8  Pongo_abelii                0.10%    failed      0.00%
+   9  Loxodonta_africana          0.30%    passed     19.18%
+  10  Ornithorhynchus_anatinus   31.40%    failed      0.76%
+****  TOTAL                       6.09%  6 sequences failed composition chi2 test (p-value<5%; df=3)
+Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
+1		10	999	105	727		locus_01.fasta.mafft.fasta
+2		10	1998	331	1334		locus_02.fasta.mafft.fasta
+3		10	2995	321	2267		locus_03.fasta.mafft.fasta
+4		10	3969	1100	1373		locus_04.fasta.mafft.fasta
+5		10	4977	471	3250		locus_05.fasta.mafft.fasta
+6		10	6909	2046	3274		locus_06.fasta.mafft.fasta
+7		10	6003	905	4301		locus_07.fasta.mafft.fasta
+8		10	7893	1940	3435		locus_08.fasta.mafft.fasta
+9		10	10250	2075	4610		locus_09.fasta.mafft.fasta
+10		10	9000	1514	6210		locus_10.fasta.mafft.fasta
+Degree of missing data: 0.000
+Info: multi-threading strategy over partitions
+
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.010 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Initial log-likelihood: -271977.854
+Current log-likelihood at step 1: -256241.599
+Current log-likelihood at step 2: -255986.188
+Current log-likelihood at step 3: -255983.858
+Parameters optimization took 2 rounds (0.332 sec)
+
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+Initial log-likelihood: -255760.089
+Current log-likelihood at step 1: -255758.678
+Current log-likelihood at step 2: -255758.421
+Partition-specific rates:  0.496 0.627 0.382 1.599 0.585 1.648 0.622 1.220 1.103 0.754
+Parameters optimization took 1 rounds (0.075 sec)
+
+Time for fast ML tree search: 0.554 seconds
+
+NOTE: ModelFinder requires 94 MB RAM!
+Selecting individual models for 10 charsets using BIC...
++R4 reinitialized from +R3 with factor 0.500
++R4 reinitialized from +R3 with factor 0.250
+Full partition model BIC score: 512610.406 (LnL: -255759.455  df:100)
+Partition information was printed to concatenated_partitioned.best_scheme.nex
+Partition information in Raxml format was printed to concatenated_partitioned.best_scheme
+
+All model information printed to concatenated_partitioned.model.gz
+CPU time for ModelFinder: 35.769 seconds (0h:0m:35s)
+Wall-clock time for ModelFinder: 10.168 seconds (0h:0m:10s)
+Generating 1000 samples for ultrafast bootstrap (seed: 101641)...
+
+NOTE: 82 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -266344.630
+Current log-likelihood at step 1: -257475.946
+Current log-likelihood at step 2: -256657.986
+Current log-likelihood at step 3: -256230.385
+Current log-likelihood at step 4: -255767.404
+Current log-likelihood at step 5: -255759.596
+Current log-likelihood at step 6: -255758.845
+Current log-likelihood at step 7: -255758.538
+Current log-likelihood at step 8: -255758.338
+Current log-likelihood at step 9: -255758.212
+Current log-likelihood at step 10: -255758.032
+Current log-likelihood at step 11: -255757.964
+Partition-specific rates:  0.451 0.572 0.349 1.472 0.537 2.164 0.587 1.113 1.007 0.695
+Parameters optimization took 10 rounds (0.768 sec)
+
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 3.4604e-05 secs using 4413% CPU
+Computing ML distances took 0.000069 sec (of wall-clock time) 0.001566 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000530027 secs using 502.4% CPU
+Computing RapidNJ tree took 0.003410 sec (of wall-clock time) 0.011930 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -258359.706
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 1.228 second
+Computing log-likelihood of 88 initial trees ... 1.026 seconds
+Current best score: -255757.964
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -255757.964
+Current log-likelihood at step 1: -255757.917
+Parameters optimization took 0 rounds (0.045 sec)
+
+BETTER TREE FOUND at iteration 1: -255757.917
+Iteration 10 / LogL: -255757.961 / Time: 0h:0m:16s
+Iteration 20 / LogL: -255758.063 / Time: 0h:0m:19s
+Finish initializing candidate tree set (1)
+Current best tree score: -255757.917 / CPU time: 7.715
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -255757.917
+Iteration 30 / LogL: -255758.030 / Time: 0h:0m:20s (0h:0m:26s left)
+Iteration 40 / LogL: -255757.917 / Time: 0h:0m:22s (0h:0m:18s left)
+Iteration 50 / LogL: -255757.985 / Time: 0h:0m:23s (0h:0m:13s left)
+Iteration 60 / LogL: -255757.917 / Time: 0h:0m:24s (0h:0m:10s left)
+Iteration 70 / LogL: -255758.059 / Time: 0h:0m:26s (0h:0m:7s left)
+Iteration 80 / LogL: -255758.564 / Time: 0h:0m:27s (0h:0m:4s left)
+Iteration 90 / LogL: -255776.369 / Time: 0h:0m:28s (0h:0m:2s left)
+Iteration 100 / LogL: -255758.079 / Time: 0h:0m:29s (0h:0m:0s left)
+Refining ufboot trees with NNI 5 branches...
+100 samples done
+200 samples done
+300 samples done
+400 samples done
+500 samples done
+600 samples done
+700 samples done
+800 samples done
+900 samples done
+1000 samples done
+Total 87 ufboot trees refined
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:1m:30s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+Initial log-likelihood: -255757.917
+Current log-likelihood at step 1: -255757.881
+Current log-likelihood at step 2: -255757.850
+Current log-likelihood at step 3: -255757.828
+Current log-likelihood at step 4: -255757.807
+Current log-likelihood at step 5: -255757.788
+Current log-likelihood at step 6: -255757.774
+Current log-likelihood at step 7: -255757.758
+Current log-likelihood at step 8: -255757.744
+Current log-likelihood at step 9: -255757.734
+Current log-likelihood at step 10: -255757.722
+Current log-likelihood at step 11: -255757.712
+Current log-likelihood at step 12: -255757.703
+Partition-specific rates:  0.450 0.571 0.348 1.469 0.536 2.172 0.587 1.113 1.005 0.694
+Parameters optimization took 11 rounds (0.489 sec)
+
+Partition information was printed to concatenated_partitioned.best_model.nex
+BEST SCORE FOUND : -255757.703
+Creating bootstrap support values...
+Split supports printed to NEXUS file concatenated_partitioned.splits.nex
+Total tree length: 1.479
+
+Total number of iterations: 102
+CPU time used for tree search: 341.001 sec (0h:5m:41s)
+Wall-clock time used for tree search: 78.362 sec (0h:1m:18s)
+Total CPU time used: 383.379 sec (0h:6m:23s)
+Total wall-clock time used: 90.834 sec (0h:1m:30s)
+UFBoot trees printed to concatenated_partitioned.ufboot
+
+Computing bootstrap consensus tree...
+Reading input file concatenated_partitioned.splits.nex...
+10 taxa and 22 splits.
+Consensus tree written to concatenated_partitioned.contree
+Reading input trees file concatenated_partitioned.contree
+Log-likelihood of consensus tree: -255757.703
+
+Analysis results written to: 
+  IQ-TREE report:                concatenated_partitioned.iqtree
+  Maximum-likelihood tree:       concatenated_partitioned.treefile
+  Likelihood distances:          concatenated_partitioned.mldist
+  Best partitioning scheme:      concatenated_partitioned.best_scheme.nex
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          concatenated_partitioned.splits.nex
+  Consensus tree:                concatenated_partitioned.contree
+  UFBoot trees:                  concatenated_partitioned.ufboot
+  Screen log file:               concatenated_partitioned.log
+
+Date and Time: Sun Dec  6 19:26:20 2026

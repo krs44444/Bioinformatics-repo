@@ -1,0 +1,216 @@
+IQ-TREE multicore version 2.4.0 for Linux x86 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    erdos.dsm.fordham.edu (AVX512, FMA3, 156 GB RAM)
+Command: iqtree2 -s locus_04.fasta.mafft.fasta -m MFP -B 1000 -bnni -T 5
+Seed:    970586 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec  6 19:05:14 2026
+Kernel:  AVX+FMA - 5 threads (80 CPU cores detected)
+
+Reading alignment file locus_04.fasta.mafft.fasta ... Fasta format detected
+Reading fasta file: done in 0.000437393 secs using 49.84% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 3969 columns, 2161 distinct patterns
+1100 parsimony-informative, 1496 singleton sites, 1373 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 8.6688e-05 secs using 85.36% CPU
+   1  Tupaia_belangeri           17.46%    passed     17.51%
+   2  Monodelphis_domestica      68.63%    failed      0.00%
+   3  Myotis_brandtii             3.70%    failed      0.00%
+   4  Ornithorhynchus_anatinus   43.08%    failed      1.78%
+   5  Mus_musculus                5.97%    passed     18.68%
+   6  Pongo_abelii                2.49%    passed     29.71%
+   7  Loxodonta_africana          3.63%    failed      0.88%
+   8  Dasypus_novemcinctus       10.36%    failed      0.01%
+   9  Canis_familiaris            6.73%    failed      4.83%
+  10  Tursiops_truncatus         18.29%    passed     70.50%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      18.03%  6 sequences failed composition chi2 test (p-value<5%; df=3)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -23478.097
+Optimal log-likelihood: -23477.524
+Rate parameters:  A-C: 1.06473  A-G: 3.48999  A-T: 0.83372  C-G: 0.70097  C-T: 4.03474  G-T: 1.00000
+Base frequencies:  A: 0.245  C: 0.310  G: 0.282  T: 0.163
+Proportion of invariable sites: 0.150
+Gamma shape alpha: 3.309
+Parameters optimization took 1 rounds (0.006 sec)
+Time for fast ML tree search: 0.076 seconds
+
+NOTE: ModelFinder requires 15 MB RAM!
+ModelFinder will test up to 484 DNA models (sample size: 3969 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         23706.286    25  47462.571    47462.901    47619.728
+  2  GTR+F+I       23511.644    26  47075.288    47075.645    47238.731
+  3  GTR+F+G4      23476.864    26  47005.729    47006.085    47169.172
+  4  GTR+F+I+G4    23475.448    27  47004.896    47005.280    47174.625
+  5  GTR+F+R2      23479.730    27  47013.461    47013.844    47183.190
+  6  GTR+F+R3      23476.882    29  47011.764    47012.206    47194.066
+ 14  GTR+F+I+R2    23475.637    28  47007.273    47007.686    47183.289
+ 15  GTR+F+I+R3    23473.663    30  47007.326    47007.799    47195.915
+ 25  SYM+G4        23659.384    23  47364.768    47365.048    47509.352
+ 26  SYM+I+G4      23661.222    24  47370.445    47370.749    47521.315
+ 47  TVM+F+G4      23480.337    25  47010.674    47011.004    47167.831
+ 48  TVM+F+I+G4    23478.736    26  47009.471    47009.828    47172.914
+ 69  TVMe+G4       23662.658    22  47369.315    47369.572    47507.613
+ 70  TVMe+I+G4     23663.881    23  47373.762    47374.042    47518.346
+ 91  TIM3+F+G4     23488.540    24  47025.081    47025.385    47175.951
+ 92  TIM3+F+I+G4   23486.651    25  47023.301    47023.631    47180.458
+113  TIM3e+G4      23665.326    21  47372.653    47372.887    47504.664
+114  TIM3e+I+G4    23666.835    22  47377.669    47377.925    47515.967
+135  TIM2+F+G4     23483.908    24  47015.815    47016.119    47166.686
+136  TIM2+F+I+G4   23481.818    25  47013.637    47013.966    47170.793
+157  TIM2e+G4      23698.089    21  47438.178    47438.412    47570.189
+158  TIM2e+I+G4    23698.478    22  47440.956    47441.213    47579.254
+179  TIM+F+G4      23478.282    24  47004.564    47004.868    47155.434
+180  TIM+F+I+G4    23476.068    25  47002.135    47002.465    47159.292
+201  TIMe+G4       23693.345    21  47428.689    47428.923    47560.701
+202  TIMe+I+G4     23693.590    22  47431.179    47431.436    47569.477
+223  TPM3u+F+G4    23491.933    23  47029.865    47030.145    47174.449
+224  TPM3u+F+I+G4  23490.496    24  47028.991    47029.295    47179.862
+245  TPM3+G4       23668.655    20  47377.309    47377.522    47503.035
+246  TPM3+I+G4     23669.630    21  47381.260    47381.494    47513.271
+267  TPM2u+F+G4    23487.277    23  47020.554    47020.833    47165.138
+268  TPM2u+F+I+G4  23485.656    24  47019.312    47019.616    47170.182
+289  TPM2+G4       23702.341    20  47444.681    47444.894    47570.407
+290  TPM2+I+G4     23702.204    21  47446.408    47446.643    47578.420
+311  K3Pu+F+G4     23481.780    23  47009.560    47009.840    47154.145
+312  K3Pu+F+I+G4   23480.052    24  47008.104    47008.409    47158.975
+333  K3P+G4        23697.599    20  47435.197    47435.410    47560.923
+334  K3P+I+G4      23697.349    21  47436.698    47436.932    47568.709
+355  TN+F+G4       23488.698    23  47023.396    47023.676    47167.981
+356  TN+F+I+G4     23486.779    24  47021.559    47021.863    47172.429
+377  TNe+G4        23698.790    20  47437.580    47437.792    47563.305
+378  TNe+I+G4      23699.018    21  47440.037    47440.271    47572.048
+399  HKY+F+G4      23492.057    22  47028.114    47028.371    47166.412
+400  HKY+F+I+G4    23490.610    23  47027.220    47027.500    47171.804
+421  K2P+G4        23703.096    19  47444.193    47444.385    47563.632
+422  K2P+I+G4      23702.967    20  47445.933    47446.146    47571.659
+443  F81+F+G4      24397.408    21  48836.817    48837.051    48968.828
+444  F81+F+I+G4    24394.929    22  48833.859    48834.115    48972.157
+465  JC+G4         24543.054    18  49122.108    49122.281    49235.261
+466  JC+I+G4       24541.594    19  49121.188    49121.381    49240.627
+Akaike Information Criterion:           TIM+F+I+G4
+Corrected Akaike Information Criterion: TIM+F+I+G4
+Bayesian Information Criterion:         K3Pu+F+G4
+Best-fit model: K3Pu+F+G4 chosen according to BIC
+
+All model information printed to locus_04.fasta.mafft.fasta.model.gz
+CPU time for ModelFinder: 6.755 seconds (0h:0m:6s)
+Wall-clock time for ModelFinder: 1.361 seconds (0h:0m:1s)
+Generating 1000 samples for ultrafast bootstrap (seed: 970586)...
+
+NOTE: 11 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -24397.801
+2. Current log-likelihood: -23855.982
+3. Current log-likelihood: -23616.364
+4. Current log-likelihood: -23572.411
+5. Current log-likelihood: -23486.667
+6. Current log-likelihood: -23481.906
+7. Current log-likelihood: -23481.792
+Optimal log-likelihood: -23481.779
+Rate parameters:  A-C: 1.00000  A-G: 3.64108  A-T: 0.71899  C-G: 0.71899  C-T: 3.64108  G-T: 1.00000
+Base frequencies:  A: 0.245  C: 0.310  G: 0.282  T: 0.163
+Gamma shape alpha: 1.391
+Parameters optimization took 7 rounds (0.062 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00020426 secs using 1968% CPU
+Computing ML distances took 0.000274 sec (of wall-clock time) 0.004078 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000505574 secs using 411.8% CPU
+Computing RapidNJ tree took 0.003843 sec (of wall-clock time) 0.009100 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -23580.078
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.148 second
+Computing log-likelihood of 89 initial trees ... 0.129 seconds
+Current best score: -23481.779
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -23481.542
+Iteration 10 / LogL: -23481.642 / Time: 0h:0m:2s
+UPDATE BEST LOG-LIKELIHOOD: -23481.541
+Iteration 20 / LogL: -23481.635 / Time: 0h:0m:2s
+Finish initializing candidate tree set (1)
+Current best tree score: -23481.541 / CPU time: 0.750
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -23481.540
+UPDATE BEST LOG-LIKELIHOOD: -23481.540
+Iteration 30 / LogL: -23481.594 / Time: 0h:0m:2s (0h:0m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -23481.540
+Iteration 40 / LogL: -23481.627 / Time: 0h:0m:2s (0h:0m:1s left)
+Iteration 50 / LogL: -23481.572 / Time: 0h:0m:2s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -23481.540
+Iteration 60 / LogL: -23481.540 / Time: 0h:0m:3s (0h:0m:1s left)
+Iteration 70 / LogL: -23481.609 / Time: 0h:0m:3s (0h:0m:0s left)
+Iteration 80 / LogL: -23481.569 / Time: 0h:0m:3s (0h:0m:0s left)
+Iteration 90 / LogL: -23481.594 / Time: 0h:0m:3s (0h:0m:0s left)
+Iteration 100 / LogL: -23481.611 / Time: 0h:0m:4s (0h:0m:0s left)
+Refining ufboot trees with NNI 1 branch...
+100 samples done
+200 samples done
+300 samples done
+400 samples done
+500 samples done
+600 samples done
+700 samples done
+800 samples done
+900 samples done
+1000 samples done
+Total 471 ufboot trees refined
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:13s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -23481.540
+Optimal log-likelihood: -23481.540
+Rate parameters:  A-C: 1.00000  A-G: 3.63976  A-T: 0.71859  C-G: 0.71859  C-T: 3.63976  G-T: 1.00000
+Base frequencies:  A: 0.245  C: 0.310  G: 0.282  T: 0.163
+Gamma shape alpha: 1.394
+Parameters optimization took 1 rounds (0.009 sec)
+BEST SCORE FOUND : -23481.540
+Creating bootstrap support values...
+Split supports printed to NEXUS file locus_04.fasta.mafft.fasta.splits.nex
+Total tree length: 2.088
+
+Total number of iterations: 102
+CPU time used for tree search: 60.615 sec (0h:1m:0s)
+Wall-clock time used for tree search: 12.464 sec (0h:0m:12s)
+Total CPU time used: 67.940 sec (0h:1m:7s)
+Total wall-clock time used: 14.010 sec (0h:0m:14s)
+UFBoot trees printed to locus_04.fasta.mafft.fasta.ufboot
+
+Computing bootstrap consensus tree...
+Reading input file locus_04.fasta.mafft.fasta.splits.nex...
+10 taxa and 29 splits.
+Consensus tree written to locus_04.fasta.mafft.fasta.contree
+Reading input trees file locus_04.fasta.mafft.fasta.contree
+Log-likelihood of consensus tree: -23481.540
+
+Analysis results written to: 
+  IQ-TREE report:                locus_04.fasta.mafft.fasta.iqtree
+  Maximum-likelihood tree:       locus_04.fasta.mafft.fasta.treefile
+  Likelihood distances:          locus_04.fasta.mafft.fasta.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          locus_04.fasta.mafft.fasta.splits.nex
+  Consensus tree:                locus_04.fasta.mafft.fasta.contree
+  UFBoot trees:                  locus_04.fasta.mafft.fasta.ufboot
+  Screen log file:               locus_04.fasta.mafft.fasta.log
+
+Date and Time: Sun Dec  6 19:05:29 2026

@@ -1,0 +1,11 @@
+concatenated_partitioned.log:BEST SCORE FOUND : -255757.703
+locus_01.fasta.mafft.fasta.log:BEST SCORE FOUND : -3315.793
+locus_02.fasta.mafft.fasta.log:BEST SCORE FOUND : -8067.257
+locus_03.fasta.mafft.fasta.log:BEST SCORE FOUND : -9795.101
+locus_04.fasta.mafft.fasta.log:BEST SCORE FOUND : -23481.540
+locus_05.fasta.mafft.fasta.log:BEST SCORE FOUND : -17705.861
+locus_06.fasta.mafft.fasta.log:BEST SCORE FOUND : -37693.206
+locus_07.fasta.mafft.fasta.log:BEST SCORE FOUND : -23011.290
+locus_08.fasta.mafft.fasta.log:BEST SCORE FOUND : -43122.414
+locus_09.fasta.mafft.fasta.log:BEST SCORE FOUND : -51838.276
+locus_10.fasta.mafft.fasta.log:BEST SCORE FOUND : -36258.935

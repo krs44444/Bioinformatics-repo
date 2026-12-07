@@ -1,0 +1,11 @@
+IQ-TREE multicore version 2.4.0 for Linux x86 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    erdos.dsm.fordham.edu (AVX512, FMA3, 156 GB RAM)
+Command: iqtree2 -s *_mafft.fasta -m MFP -B 1000 -bnni -T 5
+Seed:    853525 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec  6 19:04:25 2026
+Kernel:  AVX+FMA - 5 threads (80 CPU cores detected)
+
+Reading alignment file *_mafft.fasta ... ERROR: File not found *_mafft.fasta

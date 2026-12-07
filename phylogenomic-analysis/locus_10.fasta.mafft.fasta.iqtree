@@ -1,0 +1,264 @@
+IQ-TREE 2.4.0 built Feb  7 2025
+
+Input file name: locus_10.fasta.mafft.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 50677
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 10 sequences with 9000 nucleotide sites
+Number of constant sites: 6210 (= 69% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 6210 (= 69% of all sites)
+Number of parsimony informative sites: 1514
+Number of distinct site patterns: 1763
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+R2
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+GTR+F+I+R2       -36288.303   72632.607 +    0.193   72632.788 +    0.195   72831.546 +    0.898
+GTR+F+I+G4       -36295.664   72645.328 - 0.000334   72645.496 - 0.000339   72837.162 +   0.0542
+GTR+F+R3         -36286.714   72631.428 +    0.348   72631.622 +    0.349   72837.472 -   0.0464
+GTR+F+I+R3       -36285.547   72631.093 +    0.412   72631.300 +     0.41   72844.242 -  0.00157
+GTR+F+R4         -36286.737   72635.474 -   0.0461   72635.695 -   0.0456   72855.728 - 5.04e-06
+GTR+F+R2         -36311.261   72676.522 - 5.62e-11   72676.691 - 5.71e-11   72868.356 - 9.12e-09
+GTR+F+G4         -36325.106   72702.211 - 1.48e-16   72702.367 - 1.52e-16   72886.940 -  8.4e-13
+TIM3+F+I+R2      -36328.633   72709.266 - 4.36e-18   72709.422 - 4.46e-18   72893.995 - 2.47e-14
+TIM3+F+R3        -36326.891   72707.783 - 9.16e-18   72707.951 -  9.3e-18   72899.617 - 1.49e-15
+TIM3+F+I+G4      -36337.297   72724.593 - 2.05e-21   72724.738 -  2.1e-21   72902.218 - 4.05e-16
+TIM+F+R3         -36354.930   72763.859 -  6.1e-30   72764.028 - 6.19e-30   72955.694 - 9.88e-28
+TIM+F+I+R2       -36365.901   72783.801 - 2.85e-34   72783.958 - 2.91e-34   72968.531 - 1.61e-30
+TVM+F+I+R2       -36364.000   72782.000 - 7.01e-34   72782.169 - 7.11e-34   72973.835 - 1.14e-31
+TIM+F+I+G4       -36376.219   72802.438 - 2.56e-38   72802.583 - 2.63e-38   72980.063 - 5.05e-33
+TVM+F+I+G4       -36371.729   72795.458 - 8.38e-37   72795.615 - 8.56e-37   72980.188 - 4.74e-33
+TVM+F+R3         -36363.292   72782.585 - 5.23e-34   72782.766 - 5.28e-34   72981.524 - 2.43e-33
+SYM+I+R2         -36380.845   72811.689 - 2.51e-40   72811.834 - 2.57e-40   72989.314 - 4.95e-35
+SYM+I+G4         -36387.410   72822.819 - 9.59e-43   72822.953 - 9.91e-43   72993.339 - 6.61e-36
+SYM+R3           -36379.654   72811.309 - 3.03e-40   72811.465 - 3.09e-40   72996.038 - 1.71e-36
+TVMe+I+R2        -36408.893   72865.786 - 4.49e-52   72865.920 - 4.63e-52   73036.306 - 3.09e-45
+TPM3u+F+I+R2     -36404.749   72859.498 - 1.04e-50   72859.642 - 1.07e-50   73037.122 - 2.06e-45
+TN+F+R3          -36400.718   72853.436 - 2.16e-49   72853.592 -  2.2e-49   73038.165 - 1.22e-45
+TPM3u+F+R3       -36401.300   72854.601 -  1.2e-49   72854.757 - 1.23e-49   73039.330 - 6.81e-46
+TVMe+I+G4        -36416.442   72878.883 - 6.42e-55   72879.006 - 6.67e-55   73042.298 - 1.55e-46
+TVMe+R3          -36408.259   72866.518 - 3.11e-52   72866.663 - 3.19e-52   73044.143 - 6.14e-47
+TIM3e+I+R2       -36418.033   72882.066 - 1.31e-55   72882.189 - 1.36e-55   73045.481 - 3.15e-47
+TPM3u+F+I+G4     -36413.913   72875.826 - 2.96e-54   72875.960 - 3.06e-54   73046.346 - 2.04e-47
+TIM2+F+R3        -36400.436   72854.872 - 1.05e-49   72855.041 - 1.07e-49   73046.707 -  1.7e-47
+TIM3e+R3         -36416.568   72881.137 - 2.08e-55   72881.270 - 2.15e-55   73051.656 - 1.44e-48
+TIM3e+I+G4       -36425.957   72895.914 - 1.29e-58   72896.027 - 1.34e-58   73052.224 - 1.08e-48
+TN+F+I+R2        -36413.016   72876.032 - 2.67e-54   72876.177 - 2.74e-54   73053.657 - 5.28e-49
+TIM2+F+I+R2      -36412.214   72876.429 - 2.19e-54   72876.585 - 2.24e-54   73061.158 - 1.24e-50
+TN+F+I+G4        -36424.307   72896.614 - 9.07e-59   72896.748 - 9.37e-59   73067.133 - 6.25e-52
+TIM2+F+I+G4      -36423.855   72897.710 - 5.24e-59   72897.855 - 5.39e-59   73075.335 - 1.04e-53
+TPM3+R3          -36441.391   72928.783 - 9.38e-66   72928.906 - 9.74e-66   73092.197 - 2.26e-57
+TPM3+I+R2        -36446.816   72937.632 - 1.12e-67   72937.745 - 1.17e-67   73093.942 - 9.43e-58
+TPM3+I+G4        -36455.830   72953.659 - 3.72e-71   72953.762 -  3.9e-71   73102.864 - 1.09e-59
+K3Pu+F+R3        -36445.178   72942.357 - 1.06e-68   72942.513 - 1.08e-68   73127.086 - 5.99e-65
+K3Pu+F+I+R2      -36449.882   72949.764 - 2.61e-70   72949.909 - 2.68e-70   73127.388 - 5.15e-65
+K3Pu+F+I+G4      -36457.239   72962.478 - 4.52e-73   72962.612 - 4.67e-73   73132.998 - 3.12e-66
+GTR+F+I          -36456.726   72965.452 - 1.02e-73   72965.609 - 1.04e-73   73150.182 - 5.79e-70
+HKY+F+R3         -36493.103   73036.207 - 4.42e-89   73036.352 - 4.54e-89   73213.831 - 8.73e-84
+HKY+F+I+R2       -36499.412   73046.824 - 2.19e-91   73046.958 - 2.26e-91   73217.343 - 1.51e-84
+TIMe+R3          -36499.600   73047.199 - 1.81e-91   73047.333 - 1.87e-91   73217.719 - 1.25e-84
+TPM2u+F+R3       -36492.920   73037.840 - 1.95e-89   73037.996 -    2e-89   73222.569 - 1.11e-85
+HKY+F+I+G4       -36506.916   73059.832 - 3.28e-94   73059.955 -  3.4e-94   73223.246 - 7.88e-86
+TIMe+I+R2        -36507.489   73060.977 - 1.85e-94   73061.100 - 1.92e-94   73224.392 - 4.44e-86
+TPM2u+F+I+R2     -36498.433   73046.866 - 2.14e-91   73047.011 -  2.2e-91   73224.490 - 4.23e-86
+TPM2u+F+I+G4     -36506.158   73060.315 - 2.57e-94   73060.449 - 2.66e-94   73230.835 - 1.77e-87
+TIMe+I+G4        -36515.828   73075.655 -  1.2e-97   73075.768 - 1.25e-97   73231.965 - 1.01e-87
+K3P+I+R2         -36537.111   73118.221 - 6.86e-107   73118.334 - 7.16e-107   73274.531 - 5.76e-97
+K3P+R3           -36532.639   73111.279 - 2.21e-105   73111.402 - 2.29e-105   73274.693 - 5.31e-97
+K3P+I+G4         -36544.498   73130.996 - 1.15e-109   73131.099 - 1.21e-109   73280.201 - 3.38e-98
+TNe+R3           -36549.665   73145.331 - 8.9e-113   73145.454 - 9.24e-113   73308.746 - 2.14e-104
+TIM2e+R3         -36549.836   73147.672 - 2.76e-113   73147.806 - 2.85e-113   73318.192 - 1.9e-106
+TNe+I+R2         -36559.159   73162.318 - 1.82e-116   73162.431 - 1.9e-116   73318.628 - 1.53e-106
+TNe+I+G4         -36567.812   73177.624 - 8.65e-120   73177.727 - 9.07e-120   73326.828 - 2.54e-108
+TIM2e+I+R2       -36558.754   73163.507 - 1.01e-116   73163.630 - 1.04e-116   73326.922 - 2.42e-108
+TIM2e+I+G4       -36567.823   73179.646 - 3.15e-120   73179.759 - 3.29e-120   73335.956 - 2.64e-110
+K2P+R3           -36583.682   73211.364 - 4.08e-127   73211.476 - 4.26e-127   73367.673 - 3.43e-117
+K2P+I+R2         -36589.659   73221.319 - 2.81e-129   73221.421 - 2.95e-129   73370.523 - 8.24e-118
+K2P+I+G4         -36597.161   73234.322 - 4.22e-132   73234.416 - 4.45e-132   73376.422 - 4.32e-119
+TPM2+R3          -36583.944   73213.889 - 1.15e-127   73214.012 - 1.2e-127   73377.303 - 2.78e-119
+TPM2+I+R2        -36589.262   73222.525 - 1.54e-129   73222.637 - 1.61e-129   73378.834 - 1.29e-119
+TPM2+I+G4        -36596.975   73235.951 - 1.87e-132   73236.053 - 1.96e-132   73385.155 - 5.48e-121
+F81+F+I+G4       -38018.949   76081.898 -        0   76082.011 -        0   76238.208 -        0
+F81+F+I+R2       -38020.142   76086.284 -        0   76086.407 -        0   76249.698 -        0
+F81+F+R3         -38020.194   76088.388 -        0   76088.522 -        0   76258.908 -        0
+JC+I+G4          -38112.216   76262.431 -        0   76262.516 -        0   76397.426 -        0
+JC+I+R2          -38113.204   76266.409 -        0   76266.502 -        0   76408.508 -        0
+JC+R3            -38113.701   76269.402 -        0   76269.505 -        0   76418.606 -        0
+GTR+F            -38364.932   76779.864 -        0   76780.009 -        0   76957.489 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+I+R2
+
+Rate parameter R:
+
+  A-C: 1.8014
+  A-G: 4.5367
+  A-T: 0.2026
+  C-G: 1.1689
+  C-T: 8.8568
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2823
+  pi(C) = 0.2534
+  pi(G) = 0.267
+  pi(T) = 0.1973
+
+Rate matrix Q:
+
+  A   -0.8081     0.216    0.5731   0.01891
+  C    0.2406    -1.215    0.1477    0.8268
+  G    0.6059    0.1402   -0.8395   0.09335
+  T   0.02705     1.062    0.1263    -1.216
+
+Model of rate heterogeneity: Invar+FreeRate with 2 categories
+Proportion of invariable sites: 0.5538
+Site proportion and rates:  (0.3212,1.024) (0.125,5.367)
+
+ Category  Relative_rate  Proportion
+  0         0              0.5538
+  1         1.024          0.3212
+  2         5.367          0.125
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -36258.9349 (s.e. 361.8286)
+Unconstrained log-likelihood (without tree): -42292.8568
+Number of free parameters (#branches + #model parameters): 28
+Akaike information criterion (AIC) score: 72573.8699
+Corrected Akaike information criterion (AICc) score: 72574.0509
+Bayesian information criterion (BIC) score: 72772.8093
+
+Total tree length (sum of branch lengths): 0.9567
+Sum of internal branch lengths: 0.1355 (14.1674% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Tursiops_truncatus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------------------Tursiops_truncatus
+|
+|           +----------------------------Mus_musculus
+|        +--| (94)
+|        |  +-------Pongo_abelii
+|     +--| (100)
+|     |  +--------------Tupaia_belangeri
+|  +--| (93)
+|  |  |  +---------------------------------Dasypus_novemcinctus
+|  |  +--| (92)
+|  |     |                     +------------------Monodelphis_domestica
+|  |     |  +------------------| (100)
+|  |     |  |                  +----------------------------Ornithorhynchus_anatinus
+|  |     +--| (93)
+|  |        +---------------Loxodonta_africana
++--| (88)
+|  +-----------Canis_familiaris
+|
++--------------Myotis_brandtii
+
+Tree in newick format:
+
+(Tursiops_truncatus:0.1047767486,((((Mus_musculus:0.1163352510,Pongo_abelii:0.0336399609)94:0.0049578696,Tupaia_belangeri:0.0620316912)100:0.0091755732,(Dasypus_novemcinctus:0.1369238853,((Monodelphis_domestica:0.0783877305,Ornithorhynchus_anatinus:0.1160145950)100:0.0763074367,Loxodonta_africana:0.0660145697)93:0.0087137659)92:0.0087862556)93:0.0153381008,Canis_familiaris:0.0476039670)88:0.0122633978,Myotis_brandtii:0.0594501259);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -36258.934959
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------------------Tursiops_truncatus
+|
+|           +----------------------------Mus_musculus
+|        +--| (94)
+|        |  +-------Pongo_abelii
+|     +--| (100)
+|     |  +--------------Tupaia_belangeri
+|  +--| (93)
+|  |  |  +---------------------------------Dasypus_novemcinctus
+|  |  +--| (92)
+|  |     |                     +------------------Monodelphis_domestica
+|  |     |  +------------------| (100)
+|  |     |  |                  +----------------------------Ornithorhynchus_anatinus
+|  |     +--| (93)
+|  |        +---------------Loxodonta_africana
++--| (88)
+|  +-----------Canis_familiaris
+|
++--------------Myotis_brandtii
+
+
+Consensus tree in newick format: 
+
+(Tursiops_truncatus:0.1047402127,((((Mus_musculus:0.1162902797,Pongo_abelii:0.0336256815)94:0.0049659999,Tupaia_belangeri:0.0620068837)100:0.0091712900,(Dasypus_novemcinctus:0.1368610481,((Monodelphis_domestica:0.0783705932,Ornithorhynchus_anatinus:0.1159365877)100:0.0762499052,Loxodonta_africana:0.0659821703)93:0.0087119985)92:0.0087825742)93:0.0153373011,Canis_familiaris:0.0475894855)88:0.0122764981,Myotis_brandtii:0.0594275304);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t locus_10.fasta.mafft.fasta.treefile -m "GTR{1.80142,4.53666,0.202555,1.16895,8.85681}+F{0.282271,0.253449,0.266985,0.197295}+I{0.553801}+R2{0.321177,1.02437,0.125022,5.36701}" --length 9000
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s locus_10.fasta.mafft.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s locus_10.fasta.mafft.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec  6 19:06:45 2026
+Total CPU time used: 53.052508 seconds (0h:0m:53s)
+Total wall-clock time used: 11.15306162 seconds (0h:0m:11s)
+

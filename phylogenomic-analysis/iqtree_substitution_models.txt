@@ -1,0 +1,10 @@
+locus_01.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: HKY+F+G4
+locus_02.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: K2P+G4
+locus_03.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: TIM+F+I+R2
+locus_04.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: K3Pu+F+G4
+locus_05.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: TPM3u+F+G4
+locus_06.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: GTR+F+I+G4
+locus_07.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: TIM3+F+I+R2
+locus_08.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: TIM2+F+G4
+locus_09.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: TIM+F+I+G4
+locus_10.fasta.mafft.fasta.iqtree:Best-fit model according to BIC: GTR+F+I+R2
