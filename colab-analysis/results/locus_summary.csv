@@ -1,0 +1,11 @@
+Locus,Number of species,Alignment length,Gap percentage,Best-fitting model,Log-likelihood
+locus_01,10,999,15.35,HKY+F+G4,-3315.793
+locus_02,10,1998,4.74,K2P+G4,-8067.257
+locus_03,10,2995,1.65,TIM+F+R2,-9803.373
+locus_04,10,3969,18.03,K3Pu+F+G4,-23479.079
+locus_05,10,4977,22.08,TPM3+F+G4,-17705.861
+locus_06,10,6909,20.88,GTR+F+I+G4,-37695.489
+locus_07,10,6003,5.44,TIM3+F+R3,-23011.012
+locus_08,10,7893,12.84,TIM2+F+G4,-43123.992
+locus_09,10,10250,18.68,TIM+F+I+G4,-51838.303
+locus_10,10,9000,6.09,GTR+F+I+G4,-36265.608

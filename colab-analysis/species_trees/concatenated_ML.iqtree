@@ -1,0 +1,162 @@
+IQ-TREE 2.0.7 built Apr  1 2024
+
+Partition file name: mammal_project/species_trees/partitions.nex
+Input file name: mammal_project/species_trees/concatenated.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 42
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 10 taxa with 10 partitions and 54993 total sites (0% missing data)
+
+  ID  Name      Type	Seq	Site	Unique	Infor	Invar	Const
+   1  locus_01  DNA	10	999	275	105	727	727
+   2  locus_02  DNA	10	1998	477	331	1334	1334
+   3  locus_03  DNA	10	2995	429	321	2267	2267
+   4  locus_04  DNA	10	3969	2161	1100	1373	1373
+   5  locus_05  DNA	10	4977	1143	471	3250	3250
+   6  locus_06  DNA	10	6909	3139	2045	3274	3274
+   7  locus_07  DNA	10	6003	1104	905	4301	4301
+   8  locus_08  DNA	10	7893	2937	1939	3435	3435
+   9  locus_09  DNA	10	10250	3341	2075	4610	4610
+  10  locus_10  DNA	10	9000	1763	1514	6210	6209
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       0.4922  HKY{5.83775}+F{0.356155,0.180679,0.226913,0.236254}+G4{0.263655}
+   2  K2P+G4         0.6238  K2P{5.25872}+FQ+G4{0.284027}
+   3  TIM+F+R2       0.3804  TIM{2.98173,0.489912,6.21877}+F{0.294803,0.20518,0.249822,0.250195}+R2{0.828303,0.237957,0.171697,4.67625}
+   4  K3Pu+F+G4      1.6032  K3Pu{3.68582,0.716744}+F{0.244682,0.31031,0.282399,0.162609}+G4{1.33619}
+   5  TPM3+F+G4      0.5863  TPM3{1.61316,5.56242}+F{0.334287,0.180475,0.210077,0.27516}+G4{0.721149}
+   6  GTR+F+I+G4     1.6251  GTR{1.20874,3.827,0.294424,0.991653,5.56904}+F{0.274783,0.27127,0.269917,0.18403}+I{0.252796}+G4{1.08524}
+   7  TIM3+F+R3      0.6684  TIM3{1.82677,6.8142,12.254}+F{0.266857,0.272935,0.253889,0.206318}+R3{0.753901,0.111932,0.215018,2.61136,0.0310813,11.3936}
+   8  TIM2+F+G4      1.2148  TIM2{1.52702,5.37733,4.76336}+F{0.206756,0.288927,0.287211,0.217106}+G4{0.875226}
+   9  TIM+F+I+G4     1.0978  TIM{3.34399,0.84249,4.03457}+F{0.317393,0.22572,0.217694,0.239193}+I{0.189001}+G4{2.60436}
+  10  GTR+F+I+G4     0.7504  GTR{1.89068,4.87709,0.142079,1.39633,9.49968}+F{0.282271,0.253449,0.266985,0.197295}+I{0.41487}+G4{0.552378}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -255785.1357 (s.e. 854.0816)
+Unconstrained log-likelihood (without tree): -309251.4459
+Number of free parameters (#branches + #model parameters): 98
+Akaike information criterion (AIC) score: 511766.2714
+Corrected Akaike information criterion (AICc) score: 511766.6249
+Bayesian information criterion (BIC) score: 512639.9376
+
+Total tree length (sum of branch lengths): 1.3525
+Sum of internal branch lengths: 0.1951 (14.4259% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Canis_familiaris' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------Canis_familiaris
+|
+|     +--------------Dasypus_novemcinctus
+|  +--| (100)
+|  |  |  +-----------Loxodonta_africana
+|  |  +--| (70)
+|  |     |                    +-----------------------Monodelphis_domestica
+|  |     +--------------------| (100)
+|  |                          +--------------------------------Ornithorhynchus_anatinus
++--| (100)
+|  |  +---------------------------Mus_musculus
+|  +--| (100)
+|     |  +---------Pongo_abelii
+|     +--| (63)
+|        +--------------Tupaia_belangeri
+|
+|  +------------Myotis_brandtii
++--| (100)
+   +----------Tursiops_truncatus
+
+Tree in newick format:
+
+(Canis_familiaris:0.0974232406,((Dasypus_novemcinctus:0.0974178238,(Loxodonta_africana:0.0814094129,(Monodelphis_domestica:0.1565950962,Ornithorhynchus_anatinus:0.2134228643)100:0.1393015567)70:0.0055493412)100:0.0145092995,(Mus_musculus:0.1853066609,(Pongo_abelii:0.0665766527,Tupaia_belangeri:0.0984656679)63:0.0029176194)100:0.0113198429)100:0.0143536990,(Myotis_brandtii:0.0859771022,Tursiops_truncatus:0.0747557298)100:0.0071526091);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -255785.135733
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------Canis_familiaris
+|
+|     +--------------Dasypus_novemcinctus
+|  +--| (100)
+|  |  |  +-----------Loxodonta_africana
+|  |  +--| (70)
+|  |     |                    +-----------------------Monodelphis_domestica
+|  |     +--------------------| (100)
+|  |                          +--------------------------------Ornithorhynchus_anatinus
++--| (100)
+|  |  +---------------------------Mus_musculus
+|  +--| (100)
+|     |  +---------Pongo_abelii
+|     +--| (63)
+|        +--------------Tupaia_belangeri
+|
+|  +------------Myotis_brandtii
++--| (100)
+   +----------Tursiops_truncatus
+
+
+Consensus tree in newick format: 
+
+(Canis_familiaris:0.0974223794,((Dasypus_novemcinctus:0.0974140814,(Loxodonta_africana:0.0814015248,(Monodelphis_domestica:0.1566107673,Ornithorhynchus_anatinus:0.2134170111)100:0.1392824108)70:0.0055499769)100:0.0145095542,(Mus_musculus:0.1853027586,(Pongo_abelii:0.0665742119,Tupaia_belangeri:0.0984636650)63:0.0029197051)100:0.0113194573)100:0.0143535888,(Myotis_brandtii:0.0859759845,Tursiops_truncatus:0.0747544077)100:0.0071547110);
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec  7 01:06:44 2026
+Total CPU time used: 221.338408 seconds (0h:3m:41s)
+Total wall-clock time used: 134.4837885 seconds (0h:2m:14s)
+

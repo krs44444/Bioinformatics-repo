@@ -1,0 +1,283 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Apr  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    3a17fc245da4 (AVX2, FMA3, 12 GB RAM)
+Command: iqtree2 -s mammal_project/species_trees/concatenated.fasta -p mammal_project/species_trees/partitions.nex -B 1000 -T 2 -seed 42 -pre mammal_project/species_trees/concatenated_ML
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Dec  7 01:04:30 2026
+Kernel:  AVX+FMA - 2 threads (2 CPU cores detected)
+
+Reading partition model file mammal_project/species_trees/partitions.nex ...
+Reading alignment file mammal_project/species_trees/concatenated.fasta ... Fasta format detected
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 54993 columns, 13697 distinct patterns
+10806 parsimony-informative, 13406 singleton sites, 30781 constant sites
+                          Gap/Ambiguity  Composition  p-value
+   1  Canis_familiaris            7.41%    failed      0.00%
+   2  Dasypus_novemcinctus        9.65%    passed     91.45%
+   3  Loxodonta_africana          4.40%    failed      3.98%
+   4  Monodelphis_domestica      17.42%    failed      0.00%
+   5  Mus_musculus                4.16%    passed     82.03%
+   6  Myotis_brandtii            18.14%    failed      0.00%
+   7  Ornithorhynchus_anatinus   35.09%    passed     80.74%
+   8  Pongo_abelii                3.11%    failed      4.20%
+   9  Tupaia_belangeri           24.21%    passed     34.94%
+  10  Tursiops_truncatus         10.21%    failed      0.00%
+****  TOTAL                      13.38%  6 sequences failed composition chi2 test (p-value<5%; df=3)
+
+Loading 10 partitions...
+Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
+1	DNA	10	999	105	727	HKY+F+G4	locus_01
+2		10	1998	331	1334	K2P+G4	locus_02
+3	DNA	10	2995	321	2267	TIM+F+R2	locus_03
+4		10	3969	1100	1373	K3Pu+F+G4	locus_04
+5	DNA	10	4977	471	3250	TPM3+F+G4	locus_05
+6	DNA	10	6909	2045	3274	GTR+F+I+G4	locus_06
+7	DNA	10	6003	905	4301	TIM3+F+R3	locus_07
+8	DNA	10	7893	1939	3435	TIM2+F+G4	locus_08
+9	DNA	10	10250	2075	4610	TIM+F+I+G4	locus_09
+10	DNA	10	9000	1514	6210	GTR+F+I+G4	locus_10
+Degree of missing data: 0.000
+Info: multi-threading strategy over partitions
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.014 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 42)...
+
+NOTE: 85 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -272712.311
+Current log-likelihood at step 1: -257223.049
+Current log-likelihood at step 2: -256481.010
+Current log-likelihood at step 3: -256283.456
+Current log-likelihood at step 4: -256209.185
+Current log-likelihood at step 5: -256045.059
+Current log-likelihood at step 6: -256042.040
+Current log-likelihood at step 7: -256040.025
+Current log-likelihood at step 8: -256038.292
+Current log-likelihood at step 9: -256036.823
+Current log-likelihood at step 10: -256035.547
+Current log-likelihood at step 11: -256034.469
+Current log-likelihood at step 12: -256033.511
+Current log-likelihood at step 13: -256032.578
+Current log-likelihood at step 14: -256031.735
+Current log-likelihood at step 15: -256030.919
+Current log-likelihood at step 16: -256030.105
+Current log-likelihood at step 17: -256029.307
+Current log-likelihood at step 18: -256028.473
+Current log-likelihood at step 19: -256027.655
+Current log-likelihood at step 20: -256026.835
+Current log-likelihood at step 21: -256025.993
+Current log-likelihood at step 22: -256025.148
+Current log-likelihood at step 23: -256024.315
+Current log-likelihood at step 24: -256023.563
+Current log-likelihood at step 25: -256022.873
+Current log-likelihood at step 26: -256022.154
+Current log-likelihood at step 27: -256021.454
+Current log-likelihood at step 28: -256020.740
+Current log-likelihood at step 29: -256020.059
+Current log-likelihood at step 30: -256019.407
+Current log-likelihood at step 31: -256018.803
+Current log-likelihood at step 32: -256018.223
+Current log-likelihood at step 33: -256017.698
+Current log-likelihood at step 34: -256017.218
+Current log-likelihood at step 35: -256016.784
+Current log-likelihood at step 36: -256016.396
+Current log-likelihood at step 37: -256016.057
+Current log-likelihood at step 38: -256015.761
+Current log-likelihood at step 39: -256015.503
+Current log-likelihood at step 40: -256015.276
+Current log-likelihood at step 41: -256015.075
+Current log-likelihood at step 42: -256014.904
+Current log-likelihood at step 43: -256014.751
+Current log-likelihood at step 44: -256014.613
+Current log-likelihood at step 45: -256014.491
+Current log-likelihood at step 46: -256014.375
+Current log-likelihood at step 47: -256014.269
+Current log-likelihood at step 48: -256014.173
+Partition-specific rates:  0.485 0.616 0.376 1.601 0.585 1.657 0.640 1.209 1.099 0.753
+Parameters optimization took 47 rounds (12.077 sec)
+
+Computing ML distances based on estimated model parameters... 0.035 sec
+Computing BIONJ tree...
+0.001 seconds
+Log-likelihood of BIONJ tree: -255796.740
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 2.619 second
+Computing log-likelihood of 84 initial trees ... 5.830 seconds
+Current best score: -255796.740
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -255793.217
+Current log-likelihood at step 1: -255792.096
+Current log-likelihood at step 2: -255791.919
+Current log-likelihood at step 3: -255791.833
+Parameters optimization took 2 rounds (0.634 sec)
+
+BETTER TREE FOUND at iteration 1: -255791.833
+Iteration 10 / LogL: -255791.870 / Time: 0h:0m:35s
+Iteration 20 / LogL: -255791.963 / Time: 0h:0m:51s
+Finish initializing candidate tree set (1)
+Current best tree score: -255791.833 / CPU time: 36.762
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -255791.922 / Time: 0h:0m:56s (0h:2m:19s left)
+UPDATE BEST LOG-LIKELIHOOD: -255791.833
+UPDATE BEST LOG-LIKELIHOOD: -255791.833
+Iteration 40 / LogL: -255792.024 / Time: 0h:1m:6s (0h:1m:43s left)
+Iteration 50 / LogL: -255791.851 / Time: 0h:1m:11s (0h:1m:14s left)
+Log-likelihood cutoff on original alignment: -255841.172
+Iteration 60 / LogL: -255791.864 / Time: 0h:1m:20s (0h:0m:55s left)
+UPDATE BEST LOG-LIKELIHOOD: -255791.833
+Iteration 70 / LogL: -255809.124 / Time: 0h:1m:25s (0h:0m:38s left)
+Iteration 80 / LogL: -255791.866 / Time: 0h:1m:34s (0h:0m:25s left)
+Iteration 90 / LogL: -255791.861 / Time: 0h:1m:39s (0h:0m:12s left)
+Iteration 100 / LogL: -255791.833 / Time: 0h:1m:48s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -255841.172
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:1m:50s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+Initial log-likelihood: -255791.833
+Current log-likelihood at step 1: -255791.764
+Current log-likelihood at step 2: -255791.695
+Current log-likelihood at step 3: -255791.631
+Current log-likelihood at step 4: -255791.570
+Current log-likelihood at step 5: -255791.511
+Current log-likelihood at step 6: -255791.453
+Current log-likelihood at step 7: -255791.395
+Current log-likelihood at step 8: -255791.335
+Current log-likelihood at step 9: -255791.278
+Current log-likelihood at step 10: -255791.222
+Current log-likelihood at step 11: -255791.165
+Current log-likelihood at step 12: -255791.109
+Current log-likelihood at step 13: -255791.054
+Current log-likelihood at step 14: -255790.999
+Current log-likelihood at step 15: -255790.940
+Current log-likelihood at step 16: -255790.883
+Current log-likelihood at step 17: -255790.828
+Current log-likelihood at step 18: -255790.772
+Current log-likelihood at step 19: -255790.717
+Current log-likelihood at step 20: -255790.662
+Current log-likelihood at step 21: -255790.607
+Current log-likelihood at step 22: -255790.551
+Current log-likelihood at step 23: -255790.495
+Current log-likelihood at step 24: -255790.438
+Current log-likelihood at step 25: -255790.382
+Current log-likelihood at step 26: -255790.325
+Current log-likelihood at step 27: -255790.267
+Current log-likelihood at step 28: -255790.209
+Current log-likelihood at step 29: -255790.150
+Current log-likelihood at step 30: -255790.090
+Current log-likelihood at step 31: -255790.030
+Current log-likelihood at step 32: -255789.970
+Current log-likelihood at step 33: -255789.908
+Current log-likelihood at step 34: -255789.845
+Current log-likelihood at step 35: -255789.780
+Current log-likelihood at step 36: -255789.717
+Current log-likelihood at step 37: -255789.651
+Current log-likelihood at step 38: -255789.583
+Current log-likelihood at step 39: -255789.515
+Current log-likelihood at step 40: -255789.446
+Current log-likelihood at step 41: -255789.376
+Current log-likelihood at step 42: -255789.306
+Current log-likelihood at step 43: -255789.233
+Current log-likelihood at step 44: -255789.162
+Current log-likelihood at step 45: -255789.087
+Current log-likelihood at step 46: -255789.010
+Current log-likelihood at step 47: -255788.932
+Current log-likelihood at step 48: -255788.853
+Current log-likelihood at step 49: -255788.774
+Current log-likelihood at step 50: -255788.692
+Current log-likelihood at step 51: -255788.611
+Current log-likelihood at step 52: -255788.527
+Current log-likelihood at step 53: -255788.441
+Current log-likelihood at step 54: -255788.356
+Current log-likelihood at step 55: -255788.268
+Current log-likelihood at step 56: -255788.181
+Current log-likelihood at step 57: -255788.092
+Current log-likelihood at step 58: -255788.002
+Current log-likelihood at step 59: -255787.912
+Current log-likelihood at step 60: -255787.821
+Current log-likelihood at step 61: -255787.728
+Current log-likelihood at step 62: -255787.636
+Current log-likelihood at step 63: -255787.543
+Current log-likelihood at step 64: -255787.449
+Current log-likelihood at step 65: -255787.354
+Current log-likelihood at step 66: -255787.261
+Current log-likelihood at step 67: -255787.168
+Current log-likelihood at step 68: -255787.074
+Current log-likelihood at step 69: -255786.981
+Current log-likelihood at step 70: -255786.890
+Current log-likelihood at step 71: -255786.798
+Current log-likelihood at step 72: -255786.709
+Current log-likelihood at step 73: -255786.621
+Current log-likelihood at step 74: -255786.535
+Current log-likelihood at step 75: -255786.449
+Current log-likelihood at step 76: -255786.366
+Current log-likelihood at step 77: -255786.285
+Current log-likelihood at step 78: -255786.205
+Current log-likelihood at step 79: -255786.130
+Current log-likelihood at step 80: -255786.055
+Current log-likelihood at step 81: -255785.983
+Current log-likelihood at step 82: -255785.913
+Current log-likelihood at step 83: -255785.846
+Current log-likelihood at step 84: -255785.781
+Current log-likelihood at step 85: -255785.719
+Current log-likelihood at step 86: -255785.660
+Current log-likelihood at step 87: -255785.604
+Current log-likelihood at step 88: -255785.551
+Current log-likelihood at step 89: -255785.502
+Current log-likelihood at step 90: -255785.454
+Current log-likelihood at step 91: -255785.408
+Current log-likelihood at step 92: -255785.366
+Current log-likelihood at step 93: -255785.325
+Current log-likelihood at step 94: -255785.288
+Current log-likelihood at step 95: -255785.253
+Current log-likelihood at step 96: -255785.220
+Current log-likelihood at step 97: -255785.190
+Current log-likelihood at step 98: -255785.162
+Current log-likelihood at step 99: -255785.136
+Partition-specific rates:  0.492 0.624 0.380 1.603 0.586 1.625 0.668 1.215 1.098 0.750
+Parameters optimization took 99 rounds (23.845 sec)
+
+Partition information was printed to mammal_project/species_trees/concatenated_ML.best_model.nex
+BEST SCORE FOUND : -255785.136
+Creating bootstrap support values...
+Split supports printed to NEXUS file mammal_project/species_trees/concatenated_ML.splits.nex
+Total tree length: 1.352
+
+Total number of iterations: 102
+CPU time used for tree search: 159.284 sec (0h:2m:39s)
+Wall-clock time used for tree search: 95.598 sec (0h:1m:35s)
+Total CPU time used: 221.338 sec (0h:3m:41s)
+Total wall-clock time used: 133.933 sec (0h:2m:13s)
+
+Computing bootstrap consensus tree...
+Reading input file mammal_project/species_trees/concatenated_ML.splits.nex...
+10 taxa and 21 splits.
+Consensus tree written to mammal_project/species_trees/concatenated_ML.contree
+Reading input trees file mammal_project/species_trees/concatenated_ML.contree
+Log-likelihood of consensus tree: -255785.136
+
+Analysis results written to: 
+  IQ-TREE report:                mammal_project/species_trees/concatenated_ML.iqtree
+  Maximum-likelihood tree:       mammal_project/species_trees/concatenated_ML.treefile
+  Likelihood distances:          mammal_project/species_trees/concatenated_ML.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          mammal_project/species_trees/concatenated_ML.splits.nex
+  Consensus tree:                mammal_project/species_trees/concatenated_ML.contree
+  Screen log file:               mammal_project/species_trees/concatenated_ML.log
+
+Date and Time: Mon Dec  7 01:06:44 2026

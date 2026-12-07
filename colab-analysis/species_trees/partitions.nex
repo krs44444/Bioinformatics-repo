@@ -1,0 +1,14 @@
+#nexus
+begin sets;
+    charset locus_01 = 1-999;
+    charset locus_02 = 1000-2997;
+    charset locus_03 = 2998-5992;
+    charset locus_04 = 5993-9961;
+    charset locus_05 = 9962-14938;
+    charset locus_06 = 14939-21847;
+    charset locus_07 = 21848-27850;
+    charset locus_08 = 27851-35743;
+    charset locus_09 = 35744-45993;
+    charset locus_10 = 45994-54993;
+    charpartition models = HKY+F+G4:locus_01, K2P+G4:locus_02, TIM+F+R2:locus_03, K3Pu+F+G4:locus_04, TPM3+F+G4:locus_05, GTR+F+I+G4:locus_06, TIM3+F+R3:locus_07, TIM2+F+G4:locus_08, TIM+F+I+G4:locus_09, GTR+F+I+G4:locus_10;
+end;
