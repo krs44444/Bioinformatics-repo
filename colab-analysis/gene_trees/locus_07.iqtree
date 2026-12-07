@@ -1,0 +1,203 @@
+IQ-TREE 2.0.7 built Apr  1 2024
+
+Input file name: mammal_project/alignments/locus_07_aligned.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 42
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 10 sequences with 6003 nucleotide sites
+Number of constant sites: 4301 (= 71.6475% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 4301 (= 71.6475% of all sites)
+Number of parsimony informative sites: 905
+Number of distinct site patterns: 1104
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+TIM3+F+R3        -23011.388   46076.775 -   0.0206   46077.028 -   0.0212   46257.676 +    0.961
+GTR+F+R3         -23005.897   46069.795 +    0.677   46070.086 +    0.681   46264.095 -   0.0388
+GTR+F+I+G4       -23021.440   46096.880 - 8.89e-07   46097.133 - 9.11e-07   46277.781 - 4.14e-05
+GTR+F+R4         -23004.703   46071.406 +    0.302   46071.738 +    0.298   46279.107 - 2.13e-05
+TIM+F+R3         -23024.392   46102.785 - 4.64e-08   46103.038 - 4.76e-08   46283.685 - 2.16e-06
+TN+F+R3          -23030.069   46112.138 - 4.32e-10   46112.373 - 4.47e-10   46286.339 - 5.74e-07
+TIM3e+R3         -23041.056   46130.112 -  5.4e-14   46130.313 - 5.69e-14   46290.913 - 5.83e-08
+GTR+F+R2         -23028.916   46111.832 - 5.04e-10   46112.085 - 5.17e-10   46292.732 - 2.35e-08
+TIM2+F+R3        -23030.005   46114.010 -  1.7e-10   46114.263 - 1.74e-10   46294.911 - 7.89e-09
+SYM+R3           -23035.110   46122.220 -  2.8e-12   46122.455 - 2.89e-12   46296.421 - 3.71e-09
+TPM3u+F+R3       -23048.633   46149.266 - 3.75e-18   46149.501 - 3.87e-18   46323.467 - 4.97e-15
+TPM3+F+R3        -23048.633   46149.266 - 3.75e-18   46149.501 - 3.87e-18   46323.467 - 4.97e-15
+TVM+F+R3         -23043.191   46142.381 - 1.17e-16   46142.653 - 1.19e-16   46329.982 - 1.91e-16
+GTR+F+G4         -23052.838   46157.675 - 5.59e-20   46157.910 - 5.78e-20   46331.875 - 7.42e-17
+TVMe+R3          -23058.713   46167.427 - 4.27e-22   46167.644 - 4.45e-22   46334.927 - 1.61e-17
+K3Pu+F+R3        -23062.464   46176.929 - 3.69e-24   46177.164 - 3.81e-24   46351.129 - 4.89e-21
+HKY+F+R3         -23068.302   46186.604 - 2.92e-26   46186.822 - 3.05e-26   46354.105 - 1.11e-21
+TPM2u+F+R3       -23068.263   46188.527 - 1.12e-26   46188.762 - 1.16e-26   46362.727 - 1.48e-23
+TPM2+F+R3        -23068.263   46188.527 - 1.12e-26   46188.762 - 1.16e-26   46362.727 - 1.48e-23
+TIMe+R3          -23081.370   46210.741 - 1.68e-31   46210.941 - 1.76e-31   46371.541 - 1.81e-25
+TNe+R3           -23087.765   46221.530 - 7.61e-34   46221.715 - 8.08e-34   46375.631 - 2.34e-26
+TIM2e+R3         -23087.408   46222.815 -    4e-34   46223.016 - 4.21e-34   46383.616 - 4.32e-28
+K3P+R3           -23102.405   46250.810 - 3.34e-40   46250.995 - 3.54e-40   46404.911 - 1.03e-32
+K2P+R3           -23108.755   46261.510 - 1.59e-42   46261.679 - 1.69e-42   46408.910 - 1.39e-33
+GTR+F+I          -23127.494   46306.988 - 2.11e-52   46307.222 - 2.19e-52   46481.188 -  2.8e-49
+F81+F+R3         -24037.145   48122.290 -        0   48122.491 -        0   48283.090 -        0
+JC+R3            -24057.072   48156.144 -        0   48156.299 -        0   48296.844 -        0
+GTR+F            -24374.352   48798.704 -        0   48798.922 -        0   48966.204 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: TIM3+F+R3
+
+Rate parameter R:
+
+  A-C: 1.9119
+  A-G: 6.9205
+  A-T: 1.0000
+  C-G: 1.9119
+  C-T: 12.6301
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2669
+  pi(C) = 0.2729
+  pi(G) = 0.2539
+  pi(T) = 0.2063
+
+Rate matrix Q:
+
+  A   -0.7969    0.1673    0.5634   0.06616
+  C    0.1636    -1.155    0.1557    0.8356
+  G    0.5922    0.1673   -0.8257   0.06616
+  T   0.08557     1.105   0.08141    -1.272
+
+Model of rate heterogeneity: FreeRate with 3 categories
+Site proportion and rates:  (0.6021,0.007145) (0.3114,1.268) (0.0865,6.947)
+
+ Category  Relative_rate  Proportion
+  1         0.007145       0.6021
+  2         1.268          0.3114
+  3         6.947          0.0865
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23011.0120 (s.e. 295.0539)
+Unconstrained log-likelihood (without tree): -25553.4580
+Number of free parameters (#branches + #model parameters): 27
+Akaike information criterion (AIC) score: 46076.0240
+Corrected Akaike information criterion (AICc) score: 46076.2771
+Bayesian information criterion (BIC) score: 46256.9244
+
+Total tree length (sum of branch lengths): 0.8662
+Sum of internal branch lengths: 0.1404 (16.2061% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Dasypus_novemcinctus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++-------------Dasypus_novemcinctus
+|
++----------Loxodonta_africana
+|
+|        +--------Canis_familiaris
+|     +--| (100)
+|     |  |  +----------------Myotis_brandtii
+|     |  +--| (100)
+|     |     +---------Tursiops_truncatus
+|  +--| (88)
+|  |  |  +----------------------------Mus_musculus
+|  |  +--| (80)
+|  |     |  +---------Pongo_abelii
+|  |     +--| (79)
+|  |        +---------Tupaia_belangeri
++--| (72)
+   |                    +-----------------------Ornithorhynchus_anatinus
+   +--------------------| (100)
+                        +------------------------------------Monodelphis_domestica
+
+Tree in newick format:
+
+(Dasypus_novemcinctus:0.0581466517,Loxodonta_africana:0.0484807699,(((Canis_familiaris:0.0370892029,(Myotis_brandtii:0.0716605949,Tursiops_truncatus:0.0441925000)100:0.0147383583)100:0.0124813487,(Mus_musculus:0.1224940677,(Pongo_abelii:0.0440998109,Tupaia_belangeri:0.0449538032)79:0.0043320397)80:0.0067414179)88:0.0077734029,(Ornithorhynchus_anatinus:0.1025192482,Monodelphis_domestica:0.1521673872)100:0.0867545342)72:0.0075522332);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23011.011719
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++-------------Dasypus_novemcinctus
+|
++----------Loxodonta_africana
+|
+|        +--------Canis_familiaris
+|     +--| (100)
+|     |  |  +----------------Myotis_brandtii
+|     |  +--| (100)
+|     |     +---------Tursiops_truncatus
+|  +--| (88)
+|  |  |  +----------------------------Mus_musculus
+|  |  +--| (80)
+|  |     |  +---------Pongo_abelii
+|  |     +--| (79)
+|  |        +---------Tupaia_belangeri
++--| (72)
+   |                    +-----------------------Ornithorhynchus_anatinus
+   +--------------------| (100)
+                        +------------------------------------Monodelphis_domestica
+
+
+Consensus tree in newick format: 
+
+(Dasypus_novemcinctus:0.0581660188,Loxodonta_africana:0.0484969464,(((Canis_familiaris:0.0371116118,(Myotis_brandtii:0.0717165029,Tursiops_truncatus:0.0442206920)100:0.0147560881)100:0.0124911392,(Mus_musculus:0.1225642293,(Pongo_abelii:0.0441179541,Tupaia_belangeri:0.0449725203)79:0.0043266309)80:0.0067446939)88:0.0077676210,(Ornithorhynchus_anatinus:0.1025730135,Monodelphis_domestica:0.1522306462)100:0.0867727281)72:0.0075523397);
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec  7 01:02:20 2026
+Total CPU time used: 8.551687 seconds (0h:0m:8s)
+Total wall-clock time used: 4.617437897 seconds (0h:0m:4s)
+

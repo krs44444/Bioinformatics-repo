@@ -1,0 +1,180 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Apr  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    3a17fc245da4 (AVX2, FMA3, 12 GB RAM)
+Command: iqtree2 -s mammal_project/alignments/locus_07_aligned.fasta -m MFP -B 1000 -T 2 -seed 42 -pre mammal_project/gene_trees/locus_07
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Dec  7 01:02:08 2026
+Kernel:  AVX+FMA - 2 threads (2 CPU cores detected)
+
+Reading alignment file mammal_project/alignments/locus_07_aligned.fasta ... Fasta format detected
+Alignment most likely contains DNA/RNA sequences
+Alignment has 10 sequences with 6003 columns, 1104 distinct patterns
+905 parsimony-informative, 797 singleton sites, 4301 constant sites
+                          Gap/Ambiguity  Composition  p-value
+   1  Dasypus_novemcinctus        7.80%    failed      1.99%
+   2  Loxodonta_africana          7.80%    passed     85.18%
+   3  Canis_familiaris           11.24%    passed     98.55%
+   4  Mus_musculus                0.10%    passed     29.08%
+   5  Myotis_brandtii             0.15%    failed      0.00%
+   6  Pongo_abelii                0.20%    passed     89.20%
+   7  Tursiops_truncatus          6.30%    failed      2.28%
+   8  Tupaia_belangeri            9.35%    passed     83.63%
+   9  Ornithorhynchus_anatinus   11.19%    passed     46.53%
+  10  Monodelphis_domestica       0.40%    failed      0.00%
+****  TOTAL                       5.45%  4 sequences failed composition chi2 test (p-value<5%; df=3)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -23021.775
+Optimal log-likelihood: -23021.597
+Rate parameters:  A-C: 1.65516  A-G: 5.31051  A-T: 0.61086  C-G: 1.23494  C-T: 8.78109  G-T: 1.00000
+Base frequencies:  A: 0.267  C: 0.273  G: 0.254  T: 0.206
+Proportion of invariable sites: 0.358
+Gamma shape alpha: 0.427
+Parameters optimization took 1 rounds (0.016 sec)
+Time for fast ML tree search: 0.163 seconds
+
+NOTE: ModelFinder requires 7 MB RAM!
+ModelFinder will test up to 286 DNA models (sample size: 6003) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         24374.352    25  48798.704    48798.922    48966.204
+  2  GTR+F+I       23127.494    26  46306.988    46307.222    46481.188
+  3  GTR+F+G4      23052.838    26  46157.675    46157.910    46331.875
+  4  GTR+F+I+G4    23021.440    27  46096.880    46097.133    46277.781
+  5  GTR+F+R2      23028.916    27  46111.832    46112.085    46292.732
+  6  GTR+F+R3      23005.897    29  46069.795    46070.086    46264.095
+  7  GTR+F+R4      23004.703    31  46071.406    46071.738    46279.107
+ 19  SYM+R3        23035.110    26  46122.220    46122.455    46296.421
+ 32  TVM+F+R3      23043.191    28  46142.381    46142.653    46329.982
+ 45  TVMe+R3       23058.713    25  46167.427    46167.644    46334.927
+ 58  TIM3+F+R3     23011.388    27  46076.775    46077.028    46257.676
+ 71  TIM3e+R3      23041.056    24  46130.112    46130.313    46290.913
+ 84  TIM2+F+R3     23030.005    27  46114.010    46114.263    46294.911
+ 97  TIM2e+R3      23087.408    24  46222.815    46223.016    46383.616
+110  TIM+F+R3      23024.392    27  46102.785    46103.038    46283.685
+123  TIMe+R3       23081.370    24  46210.741    46210.941    46371.541
+136  TPM3u+F+R3    23048.633    26  46149.266    46149.501    46323.467
+149  TPM3+F+R3     23048.633    26  46149.266    46149.501    46323.467
+162  TPM2u+F+R3    23068.263    26  46188.527    46188.762    46362.727
+175  TPM2+F+R3     23068.263    26  46188.527    46188.762    46362.727
+188  K3Pu+F+R3     23062.464    26  46176.929    46177.164    46351.129
+201  K3P+R3        23102.405    23  46250.810    46250.995    46404.911
+214  TN+F+R3       23030.069    26  46112.138    46112.373    46286.339
+227  TNe+R3        23087.765    23  46221.530    46221.715    46375.631
+240  HKY+F+R3      23068.302    25  46186.604    46186.822    46354.105
+253  K2P+R3        23108.755    22  46261.510    46261.679    46408.910
+266  F81+F+R3      24037.145    24  48122.290    48122.491    48283.090
+279  JC+R3         24057.072    21  48156.144    48156.299    48296.844
+Akaike Information Criterion:           GTR+F+R3
+Corrected Akaike Information Criterion: GTR+F+R3
+Bayesian Information Criterion:         TIM3+F+R3
+Best-fit model: TIM3+F+R3 chosen according to BIC
+
+All model information printed to mammal_project/gene_trees/locus_07.model.gz
+CPU time for ModelFinder: 10.793 seconds (0h:0m:10s)
+Wall-clock time for ModelFinder: 7.248 seconds (0h:0m:7s)
+Generating 1000 samples for ultrafast bootstrap (seed: 42)...
+
+NOTE: 5 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -23011.388
+Optimal log-likelihood: -23011.304
+Rate parameters:  A-C: 1.91633  A-G: 6.88618  A-T: 1.00000  C-G: 1.91633  C-T: 12.62371  G-T: 1.00000
+Base frequencies:  A: 0.267  C: 0.273  G: 0.254  T: 0.206
+Site proportion and rates:  (0.593,0.006) (0.314,1.193) (0.094,6.648)
+Parameters optimization took 1 rounds (0.019 sec)
+Computing ML distances based on estimated model parameters... 0.004 sec
+Computing BIONJ tree...
+0.000 seconds
+Log-likelihood of BIONJ tree: -23019.294
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.149 second
+Computing log-likelihood of 91 initial trees ... 0.236 seconds
+Current best score: -23011.304
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -23011.244
+Iteration 10 / LogL: -23011.383 / Time: 0h:0m:0s
+Iteration 20 / LogL: -23011.969 / Time: 0h:0m:1s
+Finish initializing candidate tree set (2)
+Current best tree score: -23011.244 / CPU time: 1.138
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -23011.242
+Iteration 30 / LogL: -23011.260 / Time: 0h:0m:1s (0h:0m:4s left)
+Iteration 40 / LogL: -23011.290 / Time: 0h:0m:1s (0h:0m:3s left)
+UPDATE BEST LOG-LIKELIHOOD: -23011.242
+Iteration 50 / LogL: -23011.342 / Time: 0h:0m:2s (0h:0m:2s left)
+Log-likelihood cutoff on original alignment: -23038.824
+Iteration 60 / LogL: -23011.320 / Time: 0h:0m:2s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -23011.242
+Iteration 70 / LogL: -23011.350 / Time: 0h:0m:3s (0h:0m:1s left)
+Iteration 80 / LogL: -23024.243 / Time: 0h:0m:3s (0h:0m:0s left)
+Iteration 90 / LogL: -23024.602 / Time: 0h:0m:3s (0h:0m:0s left)
+Iteration 100 / LogL: -23011.303 / Time: 0h:0m:4s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -23039.587
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+UPDATE BEST LOG-LIKELIHOOD: -23011.242
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:4s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -23011.242
+2. Current log-likelihood: -23011.198
+3. Current log-likelihood: -23011.163
+4. Current log-likelihood: -23011.132
+5. Current log-likelihood: -23011.107
+6. Current log-likelihood: -23011.087
+7. Current log-likelihood: -23011.070
+8. Current log-likelihood: -23011.057
+9. Current log-likelihood: -23011.044
+10. Current log-likelihood: -23011.033
+11. Current log-likelihood: -23011.022
+Optimal log-likelihood: -23011.012
+Rate parameters:  A-C: 1.91195  A-G: 6.92052  A-T: 1.00000  C-G: 1.91195  C-T: 12.63013  G-T: 1.00000
+Base frequencies:  A: 0.267  C: 0.273  G: 0.254  T: 0.206
+Site proportion and rates:  (0.602,0.007) (0.311,1.268) (0.087,6.947)
+Parameters optimization took 11 rounds (0.175 sec)
+BEST SCORE FOUND : -23011.012
+Creating bootstrap support values...
+Split supports printed to NEXUS file mammal_project/gene_trees/locus_07.splits.nex
+Total tree length: 0.866
+
+Total number of iterations: 102
+CPU time used for tree search: 7.924 sec (0h:0m:7s)
+Wall-clock time used for tree search: 4.190 sec (0h:0m:4s)
+Total CPU time used: 8.552 sec (0h:0m:8s)
+Total wall-clock time used: 4.601 sec (0h:0m:4s)
+
+Computing bootstrap consensus tree...
+Reading input file mammal_project/gene_trees/locus_07.splits.nex...
+10 taxa and 29 splits.
+Consensus tree written to mammal_project/gene_trees/locus_07.contree
+Reading input trees file mammal_project/gene_trees/locus_07.contree
+Log-likelihood of consensus tree: -23011.012
+
+Analysis results written to: 
+  IQ-TREE report:                mammal_project/gene_trees/locus_07.iqtree
+  Maximum-likelihood tree:       mammal_project/gene_trees/locus_07.treefile
+  Likelihood distances:          mammal_project/gene_trees/locus_07.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          mammal_project/gene_trees/locus_07.splits.nex
+  Consensus tree:                mammal_project/gene_trees/locus_07.contree
+  Screen log file:               mammal_project/gene_trees/locus_07.log
+
+Date and Time: Mon Dec  7 01:02:20 2026
